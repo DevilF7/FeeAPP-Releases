@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-11-25T11:42:39Z",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUb3JRa21VcDJRb2lSRFI5VXM1bkxUUVAydnFwdkFaUVZNdTd6MHlLUVpiNmxCOUpkamhrQnZTTENTWEU2Q0drWDdNS1p0cS9JRkFtUnhZUlF5WjFVWDhjYm1lWHRWUFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA2OTQzCWZpbGU6TWVlcmFtYXggRmVlIE1hbmFnZXJfMS40LjBfeDY0LXNldHVwLmV4ZQpkRFVZTDVJZGY2NnpzVGdXdFF2SWp6MUNjZWlzMEJ6Z1cvREdTdEVNdHM4c1hoSjdLTXF4OWRFbjNHcjluZ252Y29OaS9xVUxwYW9LZ1lZaDQ4b1dEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/DevilF7/FeeAPP-Releases/main/releases/1.4.0/Meeramax-Fee-Manager-1.4.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUb3JRa21VcDJRb2tiTGZMclJCUlMvQk1pMEhUSXBTNlR2QXpYRWRLUTdBaTJGald2MUlWNER1SXNjYVFvbzFYZWF0aXI4L3E3YW13MG1UaXNuUzIyY1FNeWpsRnBtZ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk5MTE1CWZpbGU6TWVlcmFtYXggRmVlIE1hbmFnZXJfMS40LjFfeDY0LXNldHVwLmV4ZQpTQnpObWhQSmNQUVZxK3J2UEZ6YUlZaUROTFpKZzAwa2swemRsdzVsbVdEWHFkT0N2K010d1lRNmJYd0l6NWhrazVJZGNreHhCdXRneGwzRlk3bmJEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/DevilF7/FeeAPP-Releases/main/releases/1.4.1/Meeramax-Fee-Manager-1.4.1-setup.exe"
     }
   },
-  "notes": "Meeramax Fee Manager 1.4.0 — signed Windows update"
+  "notes": "Meeramax Fee Manager 1.4.1 — signed Windows update",
+  "pub_date": "2026-12-10T10:38:47Z"
 }
